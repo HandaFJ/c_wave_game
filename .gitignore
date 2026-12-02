@@ -1,0 +1,11 @@
+# Compiled binaries and object files
+wave_game
+*.o
+*.out
+*.dSYM/
+build/
+
+# macOS / editor / temporary files
+.DS_Store
+*.swp
+*~
